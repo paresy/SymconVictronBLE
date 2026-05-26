@@ -1,0 +1,1 @@
+This module is based on https://github.com/keshavdv/victron-ble and was ported to PHP and Symcon.

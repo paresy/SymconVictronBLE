@@ -1,0 +1,12 @@
+{
+    "id": "{D690AE19-1567-4F75-879E-8A88DE524B73}",
+    "name": "VictronBLE",
+    "author": "Michael Maroszek",
+    "url": "https://www.maroszek.de",
+    "compatibility": {
+        "version": "9.0"
+    },
+    "version": "1.0",
+    "build": 0,
+    "date": 0
+}

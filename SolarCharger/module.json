@@ -1,0 +1,16 @@
+{
+    "id": "{7AB6750B-0A43-4E75-AFF8-044954FCFF7E}",
+    "name": "Victron BLE Solar Charger",
+    "type": 3,
+    "vendor": "Victron Energy",
+    "aliases": ["Victron Solar Charger MPPT (BLE)"],
+    "prefix": "VEBLE",
+    "url": "https://www.maroszek.de",
+    "parentRequirements": [
+        "{C3D4E5F6-7A8B-9C0D-1E2F-3A4B5C6D7E8F}"
+    ],
+    "childRequirements": [],
+    "implemented": [
+        "{A6E2B2F0-4B7A-4E3C-9C1D-8F5A3D6E7B90}"
+    ]
+}
