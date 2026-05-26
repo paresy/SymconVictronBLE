@@ -4,14 +4,6 @@
             "type": "ValidationTextBox",
             "caption": "Encryption Key",
             "name": "EncryptionKey"
-        },
-        {
-            "type": "NumberSpinner",
-            "caption": "Interval",
-            "name": "Poller",
-            "suffix": "seconds"
         }
-    ],
-    "actions": [
     ]
 }
